@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #f0f7ff;
+  --color-brand-100: #e0effe;
+  --color-brand-500: #3b82f6;
+  --color-brand-600: #2563eb;
+  --color-brand-700: #1d4ed8;
+  --color-brand-800: #1e40af;
+  --color-brand-900: #1e3a8a;
+  --color-brand-light: #f8fafc;
+  --color-brand-blue: #2563eb;
+  --color-brand-darkBlue: #1e40af;
+  --color-brand-accent: #3b82f6;
+  --color-brand-border: #e2e8f0;
+  --color-sidebar: #0f172a;
+  
+  --font-sans: 'Inter', 'Noto Sans KR', sans-serif;
+}
+
+@layer utilities {
+  .sidebar-transition {
+    transition: all 0.3s ease-in-out;
+  }
+  .main-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 8px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+  }
+  .workflow-scroll::-webkit-scrollbar {
+    height: 8px;
+  }
+  .workflow-scroll::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+  }
+  .workflow-scroll::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+  }
+  .workflow-scroll::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+  }
+}
